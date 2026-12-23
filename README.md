@@ -149,7 +149,4 @@ Open the Power BI `.pbix` file in Power BI Desktop. If necessary, update the dat
 ## Project Report
 
 The accompanying report documents the project workflow, data preparation, SQL analysis, dashboard, and business recommendations.
-
----
-
-**Skills Demonstrated:** Data Cleaning · Exploratory Data Analysis · Python · Pandas · SQL · PostgreSQL · Database Integration · Data Visualization · Power BI · Business Intelligence · Data Storytelling
+ 
