@@ -154,10 +154,11 @@ The accompanying report documents the project workflow, data preparation, SQL an
 
 ## Additional Analysis
 - Does purchase frequency differ between subscribers and non-subscribers?
-  
+  ![Table](images/AA_1.jpg)
 - Which customer age groups rely most heavily on discounts?
-  
+  ![Table](images/AA_2.jpg)
 - Are higher review ratings associated with particular product categories?
+  ![Table](images/AA_3.jpg)
  
 ## Acknowledgments
 
