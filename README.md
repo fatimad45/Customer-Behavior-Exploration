@@ -65,8 +65,7 @@ Developed SQL queries to investigate key business questions:
 8. **Top Products by Category:** Identified the three most purchased products within each category.
 9. **Repeat Buyers & Subscriptions:** Examined whether customers with more than five purchases were more likely to subscribe.
 10. **Revenue by Age Group:** Analyzed revenue contributions across customer age groups.
-
-*See images folder for reference
+ 
 
 ### 5. Power BI Dashboard
 
@@ -82,7 +81,7 @@ Dashboard highlights include:
 
 ## Dashboard
 
-![Customer Shopping Behavior Power BI Dashboard](images/customer_behavior_dashboard.png)
+![Customer Shopping Behavior Power BI Dashboard](images/CB_Dashboard.jpg)
 
 ## Key Findings & Business Recommendations
 
