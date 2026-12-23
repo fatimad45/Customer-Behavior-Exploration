@@ -10,6 +10,8 @@ The goal was to transform raw transactional data into actionable insights throug
 
 ## Dataset
 
+The customer shopping behavior dataset was obtained from Amlan Mohanty's Customer Trends Analysis repository, which provides the CSV used for this analysis.
+
 The dataset contains **3,900 records and 18 columns**, covering:
 
 - **Customer demographics:** Age, gender, location, and subscription status.
@@ -149,4 +151,14 @@ Open the Power BI `.pbix` file in Power BI Desktop. If necessary, update the dat
 ## Project Report
 
 The accompanying report documents the project workflow, data preparation, SQL analysis, dashboard, and business recommendations.
+
+## Additional Analysis
+- Does purchase frequency differ between subscribers and non-subscribers?
+  
+- Which customer age groups rely most heavily on discounts?
+  
+- Are higher review ratings associated with particular product categories?
  
+## Acknowledgments
+
+This project was completed as a hands-on learning project, with guidance from [Amlan Mohanty's data analytics tutorial](https://www.youtube.com/). The tutorial provided a starting point for exploring an end-to-end analytics workflow, which I implemented and documented using Python, PostgreSQL, SQL, and Power BI.
