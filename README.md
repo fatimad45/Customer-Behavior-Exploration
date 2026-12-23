@@ -89,11 +89,9 @@ Dashboard highlights include:
 
 The analysis informed several recommendations:
 
-- **Increase subscriptions:** Promote exclusive subscriber benefits to encourage subscription adoption.
-- **Strengthen customer loyalty:** Develop loyalty programs that encourage repeat customers to become loyal customers.
-- **Optimize discount strategies:** Evaluate discount effectiveness while balancing sales growth and profit margins.
-- **Improve product positioning:** Highlight highly rated and best-selling products in marketing campaigns.
-- **Target marketing efforts:** Focus on high-revenue age groups and customers using express shipping.
+- **Product Quality Monitoring** -- Monitor average ratings and review counts to identify products that may need quality improvements.
+- **Targeted Subscription Conversion** -- Identify repeat purchasers who have not subscribed and test incentives to encourage subscription adoption.
+- **Customer Retention Strategies** -- Tailor engagement strategies to new, returning, and loyal customer segments.
 
 ## How to Run
 
